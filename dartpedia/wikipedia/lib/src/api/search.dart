@@ -6,7 +6,7 @@ import '../model/search_results.dart';
 Future<SearchResults> search(String searchTerm) async {
   final Uri url = Uri.https(
     'en.wikipedia.org',
-    '/w/api/.php',
+    '/w/api.php',
     <String, Object?> {
       'action': 'opensearch',
       'format': 'json',
